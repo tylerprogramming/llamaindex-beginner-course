@@ -70,7 +70,7 @@ llama-index-readers-llama-parse==0.3.0
 llama-index-vector-stores-chroma==0.2.0
 llama-parse==0.5.3
 llvmlite==0.43.0
-Mako==1.3.5
+Mako==1.4.3
 markdown-it-py==3.0.0
 MarkupSafe==2.1.5
 marshmallow==3.22.0
@@ -105,7 +105,7 @@ opentelemetry-proto==1.27.0
 opentelemetry-sdk==1.27.0
 opentelemetry-semantic-conventions==0.48b0
 opentelemetry-util-http==0.48b0
-orjson==3.10.7
+orjson==3.11.6
 overrides==7.7.0
 packaging==23.2
 pandas==2.2.2
@@ -115,7 +115,7 @@ propcache==0.5.4
 protobuf==4.25.4
 psutil==5.9.8
 pyarrow==17.0.0
-pyasn1==0.6.0
+pyasn1==0.6.5
 pyasn1_modules==0.4.0
 pydantic==2.9.1
 pydantic_core==2.23.3
@@ -127,7 +127,7 @@ PyPika==0.48.9
 pyproject_hooks==1.1.0
 python-dateutil==2.9.0.post0
 python-dotenv==1.0.1
-python-multipart==0.0.9
+python-multipart==0.0.34
 pytz==2024.1
 PyYAML==6.0.2
 regex==2024.7.24
