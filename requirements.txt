@@ -85,7 +85,7 @@ networkx==3.3
 nltk==3.10.4
 numba==0.60.0
 numpy==1.26.4
-oauthlib==3.2.2
+oauthlib==4.0.1
 onnxruntime==1.16.3
 openai==1.44.1
 openinference-instrumentation==0.1.17
